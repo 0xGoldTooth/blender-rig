@@ -1,5 +1,1 @@
-Use the Blender clip as the motion reference. Follow its blinks, gaze, jaw movement, and head turns in the same order and at the same time.
-
-Use the still image as the appearance reference. Keep the face, hair, clothing, background, and lighting consistent between frames.
-
-Keep the camera locked. Leave out the Blender mesh, rig controls, and cursor.
+Use the Blender clip for movement and timing. Use the portrait for the subject’s appearance. Match the blinks, gaze changes, jaw movement, and head turns in the reference clip. Keep the camera fixed. Leave out the Blender mesh lines, control handles, and cursor.
