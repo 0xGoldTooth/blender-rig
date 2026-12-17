@@ -1,1 +1,19 @@
-Use the Blender clip for movement and timing. Use the portrait for the subject’s appearance. Match the blinks, gaze changes, jaw movement, and head turns in the reference clip. Keep the camera fixed. Leave out the Blender mesh lines, control handles, and cursor.
+SHOT
+Generate a single realistic beauty close-up using the supplied references. Target a 28-second vertical shot at 9:16 and 1080p if those settings are available. Use a fixed camera at eye level. Keep the same crop throughout. No cuts, zooms, transitions, dialogue, or subtitles.
+
+MOTION INPUT — VIDEO 1
+Use the Blender render as the performance track. Follow the changes in gaze, eyelids, brows, lips, jaw, tongue, head angle, and shoulders. Match when each move starts, peaks, and settles. Hold the pauses in the source. Use the timing cues below to identify the beats; if a cue and the video disagree, follow the video. Do not carry over the gray surface, wireframe, blank eyes, rig handles, or cursor.
+
+APPEARANCE INPUT — IMAGE 1
+Use the portrait for the subject, makeup, hair, wardrobe, jewelry, backdrop, and lighting. Preserve those features as the expression changes. Keep one subject throughout. Preserve the direction of the studio light and let highlights and shadows move across the face naturally as the head turns. Keep small details visible: skin texture, eye reflections, and the movement of loose hair and earrings.
+
+PERFORMANCE CUES
+00:00–00:03.5 — Start on a steady gaze. Let one side of the mouth lift, then raise the brow, angle the head slightly, and close and reopen one eyelid.
+00:03.5–00:07 — Let the small smile spread into a grin. Reveal the upper teeth, then open into a brief laugh with a small backward head tilt.
+00:07–00:12.4 — Bring the jaw back up. The smile tightens into a grimace, then the nose wrinkles and the eyes widen. Keep the two sides of the face slightly offset where they are offset in Video 1.
+00:12.4–00:17 — Bring the head forward, raise one shoulder and then the other, and open the jaw wide. Follow the small change in torso and head direction.
+00:17–00:22.4 — Bring the tongue just onto the lower lip, move it briefly across the lip, then draw it back in. Drop the shoulders in the order shown.
+00:22.4–00:28 — Ease the gaze, turn toward the camera, and tilt the head slightly back. Near the end, follow the tongue movement inside the mouth and hold the last expression until the cut.
+
+CHECK THE OUTPUT
+Maintain the same face and framing from start to finish. Keep eyes, teeth, tongue, and jaw anatomically coherent. No extra expressions, speech, changes to the portrait’s look, artificial skin smoothing, drifting light, or visible Blender UI.
